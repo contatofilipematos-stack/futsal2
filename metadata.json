@@ -1,0 +1,6 @@
+{
+  "name": "Página de Vendas - Treinos de Futsal",
+  "description": "Uma landing page de alta conversão otimizada para celular para venda do infoproduto +250 Treinos de Futsal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
